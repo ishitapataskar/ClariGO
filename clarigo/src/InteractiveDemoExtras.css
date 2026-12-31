@@ -1,0 +1,427 @@
+
+/* CLARIGO - Interactive Demo New Features */
+
+.demo-section-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.demo-section-tabs button,
+.demo-device-controls button {
+  padding: 12px 18px;
+  border: 1px solid rgba(166,107,255,.4);
+  border-radius: 10px;
+  background: #17112b;
+  color: #d6c9f5;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.demo-section-tabs button:hover,
+.demo-section-tabs button.active,
+.demo-device-controls button:hover,
+.demo-device-controls button.active {
+  color: white;
+  border-color: #ff55c8;
+  background: linear-gradient(110deg,#a855f7,#ff3cac);
+  box-shadow: 0 0 16px #ff3cac55;
+}
+
+.demo-new-section {
+  padding: 26px;
+  margin: 20px 0;
+  border: 1px solid rgba(166,107,255,.3);
+  border-radius: 18px;
+  background: rgba(20,15,38,.88);
+  box-shadow: 0 10px 35px #0003;
+}
+
+.demo-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.demo-card-heading > span {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #a855f722;
+  font-size: 24px;
+}
+
+.demo-card-heading h2 {
+  margin: 0 0 5px;
+  color: #fff;
+}
+
+.demo-card-heading p {
+  margin: 0;
+  color: #aaa3c5;
+}
+
+.demo-voice-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  margin: 8px 8px 8px 0;
+  border: 1px solid #00e5ff;
+  border-radius: 9px;
+  background: #00e5ff12;
+  color: #00e5ff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.demo-voice-btn:hover {
+  background: #00e5ff25;
+  box-shadow: 0 0 15px #00e5ff55;
+}
+
+.demo-question {
+  padding: 20px;
+  margin: 16px 0;
+  border: 1px solid #a855f744;
+  border-radius: 13px;
+  background: #100c20;
+}
+
+.demo-question h3 {
+  color: #fff;
+  margin: 0 0 9px;
+}
+
+.demo-question p {
+  color: #aaa3c5;
+  margin: 0 0 10px;
+}
+
+.demo-question textarea,
+.demo-brief-editor {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #a855f755;
+  border-radius: 9px;
+  background: #080611;
+  color: #f7f4ff;
+  font: inherit;
+  line-height: 1.6;
+  outline: none;
+  resize: vertical;
+}
+
+.demo-question textarea:focus,
+.demo-brief-editor:focus {
+  border-color: #00e5ff;
+  box-shadow: 0 0 12px #00e5ff22;
+}
+
+.demo-answer-status {
+  display: inline-block;
+  margin-left: 8px;
+  color: #00e5ff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.demo-brief-editor {
+  min-height: 400px;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+.demo-save-answers-btn,
+.demo-generate-brief-btn,
+.demo-copy-brief-btn {
+  padding: 13px 20px;
+  margin: 12px 8px 8px 0;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.demo-save-answers-btn {
+  border: 1px solid #00e5ff;
+  background: #00e5ff;
+  color: #080611;
+}
+
+.demo-generate-brief-btn {
+  border: 1px solid #ff55c8;
+  background: linear-gradient(110deg,#a855f7,#ff3cac);
+  color: #fff;
+}
+
+.demo-copy-brief-btn {
+  border: 1px solid #00e5ff;
+  background: #00e5ff12;
+  color: #00e5ff;
+}
+
+.demo-save-answers-btn:hover,
+.demo-generate-brief-btn:hover,
+.demo-copy-brief-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px #a855f755;
+}
+
+.demo-empty-brief {
+  padding: 35px 20px;
+  text-align: center;
+  border: 1px dashed #a855f766;
+  border-radius: 14px;
+}
+
+.demo-empty-brief > span {
+  font-size: 45px;
+}
+
+.demo-empty-brief h3 {
+  color: white;
+}
+
+.demo-empty-brief p {
+  color: #aaa3c5;
+}
+
+.demo-device-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.demo-store-frame {
+  padding: 20px;
+  border: 1px solid #a855f755;
+  border-radius: 15px;
+  background: #f8f7fc;
+  color: #19152a;
+  transition: .25s;
+}
+
+.demo-store-frame.mobile {
+  max-width: 390px;
+  margin: auto;
+}
+
+.demo-store-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.demo-store-top strong {
+  color: #a855f7;
+  font-size: 20px;
+}
+
+.demo-store-top div {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+
+.demo-store-hero {
+  padding: 35px 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  background: linear-gradient(120deg,#e8d9ff,#ffe1f3);
+  text-align: center;
+}
+
+.demo-store-hero span {
+  color: #a855f7;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.demo-store-hero h2 {
+  color: #20132f;
+  font-size: clamp(22px,4vw,36px);
+}
+
+.demo-store-hero p {
+  color: #554564;
+}
+
+.demo-store-products {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 14px;
+}
+
+.demo-store-product {
+  padding: 15px 10px;
+  border: 1px solid #e4def0;
+  border-radius: 12px;
+  background: white;
+  text-align: center;
+}
+
+.demo-product-icon {
+  display: grid;
+  place-items: center;
+  min-height: 90px;
+  border-radius: 9px;
+  background: #f0eafa;
+  font-size: 42px;
+}
+
+.demo-store-product h3 {
+  font-size: 13px;
+}
+
+.demo-store-product strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #a855f7;
+}
+
+.demo-store-product button {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 7px;
+  border: 0;
+  border-radius: 7px;
+  background: #21152f;
+  color: white;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.demo-store-extra {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #eee8f7;
+}
+
+.demo-store-extra h3 {
+  margin-top: 0;
+}
+
+.demo-store-extra span {
+  display: inline-block;
+  padding: 6px 9px;
+  margin: 4px;
+  border-radius: 6px;
+  background: white;
+  color: #542d80;
+  font-size: 11px;
+}
+
+.demo-workspace-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 25px 0 10px;
+}
+
+.demo-workspace-heading h2 {
+  color: white;
+}
+
+.demo-workspace-heading p {
+  color: #aaa3c5;
+}
+
+.demo-live-tag {
+  color: #00e5ff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.demo-idea-display {
+  padding: 13px;
+  margin: 8px 0 16px;
+  border: 1px solid #a855f744;
+  border-radius: 9px;
+  background: #100c20;
+  color: #fff;
+  line-height: 1.6;
+}
+
+.demo-message {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  max-width: min(420px,calc(100vw - 32px));
+  padding: 15px 18px;
+  border: 1px solid #00e5ff88;
+  border-radius: 12px;
+  background: #17112b;
+  color: white;
+  box-shadow: 0 0 25px #00e5ff22;
+}
+
+.demo-message button {
+  border: 0;
+  background: transparent;
+  color: #00e5ff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .demo-section-tabs button {
+    flex: 1 1 40%;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .demo-new-section {
+    padding: 16px;
+  }
+
+  .demo-store-products {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-store-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .demo-store-top div {
+    gap: 8px;
+  }
+
+  .demo-device-controls button {
+    flex: 1;
+  }
+
+  .demo-save-answers-btn,
+  .demo-generate-brief-btn,
+  .demo-copy-brief-btn {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
